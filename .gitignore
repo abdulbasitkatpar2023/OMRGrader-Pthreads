@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+omrgrader.exe
+data/answer_sheets/*
+!data/answer_sheets/.gitkeep
+output/*
+!output/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Benchmark images (synthetic test copies)
